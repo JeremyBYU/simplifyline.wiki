@@ -1,7 +1,6 @@
 Benchmark on Apple Macbook Air M1 2020:
 
 ```
-
 |               us/op |                op/s |    err% |     total | Examples
 |--------------------:|--------------------:|--------:|----------:|:---------
 |               74.29 |           13,460.16 |    0.3% |      0.09 | `Example 1 RadialDist`
